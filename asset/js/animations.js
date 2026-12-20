@@ -1,19 +1,29 @@
 
-// ================= SCROLL REVEAL ANIMATIONS =================
+// =====================================
+// QEVANTA COMMERCE - SCROLL ANIMATIONS
+// =====================================
 
 document.addEventListener("DOMContentLoaded", function () {
 
     const revealElements = document.querySelectorAll(
-        ".section-heading, .service-card, .founder-image, .founder-content, .project-card, .cta-container"
-    );
+    ".reveal, .section-heading, .service-card, .founder-image, .founder-content, .project-card, .cta-container"
+);
 
-    revealElements.forEach(function (element) {
-        element.classList.add("reveal");
-    });
+    // If there is nothing to animate, stop.
+    if (!revealElements.length) return;
 
-    if ("IntersectionObserver" in window) {
+    // Respect reduced-motion accessibility settings.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
 
-        const revealObserver = new IntersectionObserver(function (entries, observer) {
+    // If IntersectionObserver is unavailable, show everything.
+    if (!("IntersectionObserver" in window)) {
+        return;
+    }
+
+    const revealObserver = new IntersectionObserver(
+        function (entries, observer) {
 
             entries.forEach(function (entry) {
 
@@ -24,20 +34,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
             });
 
-        }, {
-            threshold: 0.12
-        });
+        },
+        {
+            threshold: 0,
+            rootMargin: "0px 0px 100px 0px"
+        }
+    );
 
-        revealElements.forEach(function (element) {
-            revealObserver.observe(element);
-        });
+    // Only hide elements after the observer is ready.
+    document.documentElement.classList.add("js-reveal");
 
-    } else {
-
-        revealElements.forEach(function (element) {
-            element.classList.add("active");
-        });
-
-    }
+    revealElements.forEach(function (element) {
+        element.classList.add("reveal");
+        revealObserver.observe(element);
+    });
 
 });

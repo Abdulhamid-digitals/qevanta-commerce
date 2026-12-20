@@ -135,19 +135,40 @@ body {
 }
 
 
-/* Section entrance animation */
 
-.reveal {
+/* =====================================
+   SECTION ENTRANCE ANIMATION
+===================================== */
+
+/* Hide elements only when JavaScript is ready */
+
+.js-reveal .reveal {
     opacity: 0;
     transform: translateY(30px);
+
     transition:
         opacity 0.8s ease,
         transform 0.8s ease;
 }
 
-.reveal.active {
+/* Reveal activated elements */
+
+.js-reveal .reveal.active {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .js-reveal .reveal,
+    .js-reveal .reveal.active {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
 }
 
 

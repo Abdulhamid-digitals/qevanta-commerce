@@ -24,31 +24,33 @@
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="navbar">
-        <div class="container nav-container">
+<!-- ================= NAVIGATION ================= -->
+<header class="header">
+    <nav class="navbar container">
 
-            <a href="index.html" class="logo">
-                <img src="asset/image/logo.png" alt="Qevanta Commerce Logo">
+        <a href="index.html" class="logo">
+            <img src="asset/image/logo.png" alt="Qevanta Commerce Logo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="portfolio.html" class="nav-link">Our Work</a>
+            <a href="contact.html" class="nav-link active">Contact</a>
+
+            <a href="contact.html" class="nav-cta">
+                Start a Project <i class="fas fa-arrow-right"></i>
             </a>
-
-            <nav class="nav-menu" id="navMenu">
-                <a href="index.html">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="services.html">Services</a>
-                <a href="portfolio.html">Our Work</a>
-                <a href="contact.html" class="active">Contact</a>
-                <a href="contact.html" class="nav-cta">Start a Project</a>
-            </nav>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
         </div>
-    </header>
+
+    </nav>
+</header>
 
 
     <main>
@@ -343,60 +345,60 @@
     </main>
 
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
+    
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
 
-            <div class="footer-content">
+        <div class="footer-main">
 
-                <div class="footer-brand">
-                    <a href="index.html" class="logo">
-                        <img src="asset/image/logo.png" alt="Qevanta Commerce">
-                    </a>
+            <!-- Brand -->
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="asset/image/logo.png" alt="Qevanta Commerce">
+                </a>
 
-                    <p>
-                        Building better ecommerce experiences through
-                        thoughtful design, technology, and practical solutions.
-                    </p>
-                </div>
-
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <a href="index.html">Home</a>
-                    <a href="about.html">About Us</a>
-                    <a href="services.html">Services</a>
-                    <a href="portfolio.html">Our Work</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-
-                <div class="footer-links">
-                    <h4>Contact</h4>
-                    <a href="mailto:hello@qevantacommerce.com">General Enquiries</a>
-                    <a href="mailto:dev@qevantacommerce.com">Development</a>
-                    <a href="mailto:ceo@qevantacommerce.com">Office of the CEO</a>
-                    <a href="https://t.me/qevanta_commerce" target="_blank" rel="noopener noreferrer">Telegram</a>
-                </div>
-
-                <div class="footer-contact">
-                    <h4>Have a Project?</h4>
-                    <p>Let's discuss your ecommerce goals.</p>
-
-                    <a href="mailto:hello@qevantacommerce.com" class="footer-contact-link">
-                        Get in Touch
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
+                <p>
+                    Building better ecommerce experiences through
+                    thoughtful design, technology, and practical solutions.
+                </p>
             </div>
 
-            <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Qevanta Commerce. All rights reserved.</p>
-                <p>Designed with purpose. Built for commerce.</p>
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Our Work</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <!-- Explore -->
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="services.html">Ecommerce Development</a>
+                <a href="services.html">Store Optimization</a>
+                <a href="services.html">Ecommerce Management</a>
+                <a href="services.html">Store Design</a>
+
+                <h3 class="footer-connect-heading">Let's Connect</h3>
+                <p>Have a project or business idea?</p>
+                <a href="contact.html" class="footer-contact-link">
+                    Contact Qevanta Commerce
+                    <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
 
         </div>
-    </footer>
 
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Qevanta Commerce. All rights reserved.</p>
+            <p>Designed with purpose. Built for commerce.</p>
+        </div>
+
+    </div>
+</footer>
 
     <script src="asset/js/main.js"></script>
     <script src="asset/js/animations.js"></script>
