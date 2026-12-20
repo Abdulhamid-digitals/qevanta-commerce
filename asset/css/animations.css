@@ -1,0 +1,184 @@
+
+/* =====================================
+   QEVANTA COMMERCE - ANIMATIONS
+===================================== */
+
+/* Smooth page appearance */
+
+body {
+    animation: pageReveal 0.7s ease both;
+}
+
+@keyframes pageReveal {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Hero content entrance */
+
+.hero-content {
+    animation: slideInLeft 1s ease both;
+}
+
+.hero-visual {
+    animation: slideInRight 1s ease both;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* Floating cards */
+
+.floating-card-top {
+    animation: floatTop 4s ease-in-out infinite;
+}
+
+.floating-card-bottom {
+    animation: floatBottom 4.5s ease-in-out infinite;
+}
+
+@keyframes floatTop {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes floatBottom {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(12px);
+    }
+}
+
+
+/* Glowing background effects */
+
+.hero-glow-one {
+    animation: glowPulse 6s ease-in-out infinite alternate;
+}
+
+.hero-glow-two {
+    animation: glowPulse 7s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes glowPulse {
+    from {
+        opacity: 0.5;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+
+/* Image hover */
+
+.hero-image-wrapper,
+.founder-image,
+.project-image {
+    transition: transform 0.5s ease;
+}
+
+.founder-image:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Cards */
+
+.service-card,
+.project-card {
+    will-change: transform;
+}
+
+
+/* Buttons */
+
+.btn,
+.nav-cta {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+
+/* Section entrance animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Accessibility: respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* Reduce floating movement on small screens */
+
+@media (max-width: 520px) {
+    .floating-card-top,
+    .floating-card-bottom {
+        animation-duration: 6s;
+    }
+
+    .hero-glow {
+        filter: blur(70px);
+    }
+}

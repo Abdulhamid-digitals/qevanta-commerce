@@ -1,0 +1,93 @@
+
+# Qevanta Commerce — Full Website Information
+
+## Company Overview
+
+Qevanta Commerce is an ecommerce development and solutions company focused on helping businesses establish, improve, manage, and grow their online stores.
+
+The company works across multiple ecommerce platforms and provides services covering the development, design, optimization, and ongoing improvement of ecommerce websites.
+
+## Ecommerce Platforms
+
+Qevanta Commerce supports ecommerce projects involving:
+
+- Shopify
+- WooCommerce
+- BigCommerce
+- Adobe Commerce
+- Wix
+- Other ecommerce platforms
+
+## Services
+
+### Ecommerce Website Development
+Building functional, responsive ecommerce websites designed around business requirements and customer needs.
+
+### Store Design and Redesign
+Creating and improving storefront layouts, visual presentation, navigation, and customer experience.
+
+### Ecommerce Store Optimization
+Improving website usability, storefront performance, product presentation, and the overall shopping experience.
+
+### Product and Catalog Management
+Organizing product listings, product information, categories, and collections.
+
+### Ecommerce SEO
+Improving the technical and on-page search optimization of ecommerce websites.
+
+### App and Integration Setup
+Configuring appropriate ecommerce applications and integrations.
+
+### Ecommerce Website Migration
+Supporting the migration of ecommerce websites between compatible platforms.
+
+### Store Maintenance and Support
+Providing ongoing website maintenance, troubleshooting, and improvement support.
+
+### Ecommerce Marketing Support
+Supporting ecommerce businesses with relevant website-related marketing improvements.
+
+## Website Navigation
+
+### Home
+https://qevantacommerce.com/
+
+Introduces Qevanta Commerce, its services, platforms, projects, and approach to ecommerce development.
+
+### About
+https://qevantacommerce.com/about.html
+
+Explains the company's background, mission, vision, values, and founder.
+
+### Services
+https://qevantacommerce.com/services.html
+
+Presents the ecommerce development and support services offered.
+
+### Portfolio
+https://qevantacommerce.com/portfolio.html
+
+Showcases selected ecommerce projects and visual examples of ecommerce website work.
+
+### Contact
+https://qevantacommerce.com/contact.html
+
+Provides contact details and a project enquiry form.
+
+## Founder
+
+Qevanta Commerce is founded and led by Abdulhamid O., Founder and CEO.
+
+## Contact Information
+
+General enquiries: hello@qevantacommerce.com
+
+Development enquiries: dev@qevantacommerce.com
+
+Founder and CEO: ceo@qevantacommerce.com
+
+Telegram: https://t.me/qevanta_commerce
+
+## Official Website
+
+https://qevantacommerce.com

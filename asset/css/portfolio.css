@@ -1,0 +1,344 @@
+
+/* =====================================
+   PORTFOLIO HERO
+===================================== */
+
+.portfolio-hero {
+    padding: 165px 0 110px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at top, rgba(139, 92, 246, 0.14), transparent 60%),
+        #0b1120;
+}
+
+.portfolio-hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.portfolio-hero h1 {
+    font-size: clamp(2.7rem, 5.5vw, 4.5rem);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin: 25px 0;
+}
+
+.portfolio-hero h1 span,
+.portfolio-intro-heading h2 span,
+.about-section-heading h2 span,
+.portfolio-approach-content h2 span,
+.portfolio-cta h2 span {
+    background: linear-gradient(90deg, #8b5cf6, #3b82f6, #22d3ee);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.portfolio-hero-content > p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #a6b0c3;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.portfolio-hero .btn {
+    margin-top: 35px;
+}
+
+
+/* =====================================
+   PORTFOLIO INTRO
+===================================== */
+
+.portfolio-intro {
+    background: #10192a;
+}
+
+.portfolio-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.portfolio-intro-heading h2 {
+    font-size: clamp(2.1rem, 4vw, 3.2rem);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-top: 20px;
+}
+
+.portfolio-intro-text p {
+    color: #a6b0c3;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   PROJECT GRID
+===================================== */
+
+.portfolio-projects {
+    background: #0b1120;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.portfolio-card {
+    overflow: hidden;
+    border-radius: 18px;
+    background: #162032;
+    border: 1px solid rgba(148, 163, 184, 0.1);
+    transition: 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(139, 92, 246, 0.45);
+}
+
+.portfolio-card-image {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    background: #1d2940;
+}
+
+.portfolio-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.portfolio-card:hover .portfolio-card-image img {
+    transform: scale(1.05);
+}
+
+.portfolio-category {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    padding: 9px 13px;
+    border-radius: 6px;
+    background: rgba(11, 17, 32, 0.9);
+    color: #c4b5fd;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.portfolio-card-content {
+    padding: 27px;
+}
+
+.portfolio-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+}
+
+.portfolio-card-meta span {
+    font-size: 0.68rem;
+    color: #a78bfa;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.portfolio-card-meta i {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+.portfolio-card-content h3 {
+    font-size: 1.35rem;
+    margin-bottom: 13px;
+}
+
+.portfolio-card-content > p {
+    color: #a6b0c3;
+    font-size: 0.88rem;
+    line-height: 1.8;
+}
+
+.portfolio-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.portfolio-tags span {
+    padding: 7px 11px;
+    border-radius: 5px;
+    background: rgba(139, 92, 246, 0.1);
+    color: #c4b5fd;
+    font-size: 0.7rem;
+}
+
+
+/* =====================================
+   PORTFOLIO APPROACH
+===================================== */
+
+.portfolio-approach {
+    background: #10192a;
+}
+
+.portfolio-approach-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.portfolio-approach-content h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin: 20px 0;
+    letter-spacing: -1px;
+}
+
+.portfolio-approach-content > p {
+    color: #a6b0c3;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.portfolio-approach-points {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.approach-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    border-radius: 13px;
+    background: #162032;
+    border: 1px solid rgba(148, 163, 184, 0.1);
+    transition: 0.3s ease;
+}
+
+.approach-point:hover {
+    border-color: rgba(139, 92, 246, 0.5);
+    transform: translateX(5px);
+}
+
+.approach-point > i {
+    color: #a78bfa;
+    font-size: 22px;
+    margin-top: 4px;
+}
+
+.approach-point h3 {
+    font-size: 1rem;
+    margin-bottom: 7px;
+}
+
+.approach-point p {
+    color: #a6b0c3;
+    font-size: 0.83rem;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   PORTFOLIO CTA
+===================================== */
+
+.portfolio-cta {
+    background: #0b1120;
+}
+
+.portfolio-cta-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 75px 35px;
+    text-align: center;
+    border-radius: 25px;
+    background:
+        radial-gradient(circle at top right, rgba(139, 92, 246, 0.18), transparent 45%),
+        radial-gradient(circle at bottom left, rgba(34, 211, 238, 0.1), transparent 45%),
+        #162032;
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.portfolio-cta h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.portfolio-cta p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #a6b0c3;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   RESPONSIVE PORTFOLIO
+===================================== */
+
+@media (max-width: 992px) {
+
+    .portfolio-intro-grid,
+    .portfolio-approach-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .portfolio-hero {
+        padding: 130px 0 75px;
+    }
+
+    .portfolio-hero h1 {
+        font-size: 2.5rem;
+        letter-spacing: -1px;
+    }
+
+    .portfolio-hero-content > p {
+        font-size: 0.95rem;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-card-image {
+        height: 230px;
+    }
+
+    .portfolio-card-content {
+        padding: 22px;
+    }
+
+    .portfolio-cta-content {
+        padding: 55px 20px;
+    }
+
+}
