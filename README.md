@@ -30,15 +30,29 @@ qevanta-commerce/
 ├── services.html
 ├── portfolio.html
 ├── contact.html
+│
 ├── README.md
+├── sitemap.xml
+├── robots.txt
+├── llms.txt
+├── llms-full.txt
+├── AGENTS.md
 │
 └── asset/
     ├── image/
     │   ├── logo.png
     │   ├── founder/
+    │   │   ├── founder-hero.png
+    │   │   ├── founder-working.png
+    │   │   └── founder-office.png
     │   ├── hero/
+    │   │   └── ecommerce-hero.png
     │   ├── projects/
+    │   │   ├── fashion-store.png
+    │   │   ├── electronics-store.png
+    │   │   └── analytics-dashboard.png
     │   └── services/
+    │       └── responsive-ecommerce.png
     │
     ├── css/
     │   ├── style.css
